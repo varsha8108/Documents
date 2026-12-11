@@ -33,16 +33,16 @@ credit-card-balance-transfer/
 ├── README.md
 │
 ├── BRD/
-│   └── Platinum-BT-BRD.md
+│   └── BT-BRD.md
 │
 ├── FRD/
-│   └── Platinum-BT-FRD.md
+│   └── BT-FRD.md
 │
 ├── process-flow/
-│   └── Platinum-BT-Process-Flow.md
+│   └── BT-Process-Flow.md
 │
 ├── user-stories/
-│   └── Platinum-BT-User-Stories.md
+│   └── BT-User-Stories.md
 │
 └── wireframes/
     └── Draw.io diagrams and screen mockups
